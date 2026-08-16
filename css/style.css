@@ -1987,9 +1987,41 @@ section.featured {
     transition: transform 0.3s ease;
 }
 
+
 .park-item.active h3::after {
     content: '−';
 }
+
+.souvenir-category h2 .count-pill,
+.park-item h3 .count-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+    font-size: 0.72em;
+    padding: 0.1em 0.65em;
+    line-height: 1.6;
+    margin-left: 0.55rem;
+    vertical-align: middle;
+    flex-shrink: 0;
+    backdrop-filter: blur(4px);
+    border: 1px solid transparent;
+}
+
+.count-pill.pill-collected {
+    background: rgba(52, 199, 89, 0.2);
+    color: #6ee08a;
+    border-color: rgba(52, 199, 89, 0.35);
+}
+
+.count-pill.pill-missing {
+    background: rgba(255, 69, 58, 0.2);
+    color: #ff7f76;
+    border-color: rgba(255, 69, 58, 0.35);
+}
+
 
 .token-list {
     list-style: none;

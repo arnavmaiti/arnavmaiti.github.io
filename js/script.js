@@ -798,18 +798,22 @@ $(document).ready(function () {
 
         Object.keys(data).forEach(categoryKey => {
             const categoryTitle = categoryKey.replace(/_/g, ' ').toUpperCase();
+            const catCollected = data[categoryKey].reduce((sum, pg) => sum + pg.items.filter(i => i.collected).length, 0);
+            const catMissing   = data[categoryKey].reduce((sum, pg) => sum + pg.items.filter(i => !i.collected).length, 0);
             const categorySection = $(`
                 <div class="souvenir-category">
-                    <h2>${categoryTitle}</h2>
+                    <h2>${categoryTitle} <span class="count-pill pill-collected">${catCollected}</span>${catMissing > 0 ? `<span class="count-pill pill-missing">${catMissing}</span>` : ''}</h2>
                     <ul class="park-list"></ul>
                 </div>
             `);
             const parkList = categorySection.find('.park-list');
 
             data[categoryKey].forEach(parkGroup => {
+                const pgCollected = parkGroup.items.filter(i => i.collected).length;
+                const pgMissing   = parkGroup.items.filter(i => !i.collected).length;
                 const parkItem = $(`
                     <li class="park-item">
-                        <h3>${parkGroup.name}</h3>
+                        <h3>${parkGroup.name} <span class="count-pill pill-collected">${pgCollected}</span>${pgMissing > 0 ? `<span class="count-pill pill-missing">${pgMissing}</span>` : ''}</h3>
                         <ul class="token-list"></ul>
                     </li>
                 `);

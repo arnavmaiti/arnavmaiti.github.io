@@ -70,7 +70,7 @@ const portfolioData = {
           { "name": "Butte Lake", "collected": true, "date": "", "images": ["images/tokens/268_front.jpg", "images/tokens/268_back.jpg"] },
           { "name": "Warner Valley", "collected": true, "date": "", "images": ["images/tokens/271_front.jpg", "images/tokens/271_back.jpg"] },
           { "name": "Manzanita Lake", "collected": true, "date": "", "images": ["images/tokens/448_front.jpg", "images/tokens/448_back.jpg"] },
-          { "name": "Bumpass Hell", "collected": false, "date": "", "images": ["images/tokens/449_front.jpg", "images/tokens/449_back.jpg"] }
+          { "name": "Bumpass Hell", "collected": true, "date": "", "images": ["images/tokens/449_front.jpg", "images/tokens/449_back.jpg"] }
         ]
       },
       {
@@ -111,7 +111,30 @@ const portfolioData = {
           { "name": "Kuwohi", "collected": true, "date": "May 25, 2026" },
           { "name": "Cades Cove", "collected": true, "date": "May 25, 2026", "images": ["images/tokens/284_front.jpg", "images/tokens/284_back.jpg"] }
         ]
-      }
+      },
+      {
+        "name": "Red Rock Canyon National Conservation Area",
+        "items": [
+          { "name": "Mount Wilson", "collected": true, "date": "August 14, 2026", "images": ["images/tokens/88_front.jpg", "images/tokens/88_back.jpg"] }
+        ]
+      },
+      {
+        "name": "Crater Lake National Park",
+        "items": [
+          { "name": "Wizard Island", "collected": true, "date": "August 2, 2025", "images": ["images/tokens/447_front.jpg", "images/tokens/447_back.jpg"] }
+        ]
+      },
+      {
+        "name": "Yosemite National Park",
+        "items": [
+          { "name": "El Capitan", "collected": true, "date": "", "images": ["images/tokens/365_front.jpg", "images/tokens/365_back.jpg"] },
+          { "name": "Half Dome", "collected": true, "date": "", "images": ["images/tokens/363_front.jpg", "images/tokens/363_back.jpg"] },
+          { "name": "Yosemite Falls", "collected": true, "date": "", "images": ["images/tokens/364_front.jpg", "images/tokens/364_back.jpg"] },
+          { "name": "Valley View", "collected": true, "date": "", "images": ["images/tokens/630_front.jpg", "images/tokens/630_back.jpg"] },
+          { "name": "Black Bear", "collected": false, "date": "", "images": ["images/tokens/366_front.jpg", "images/tokens/366_back.jpg"] },
+          { "name": "Big Trees", "collected": false, "date": "", "images": ["images/tokens/368_front.jpg", "images/tokens/368_back.jpg"] }
+        ]
+      },
     ],
     "collector_coins": [
       {
