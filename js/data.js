@@ -135,6 +135,15 @@ const portfolioData = {
           { "name": "Big Trees", "collected": false, "date": "", "images": ["images/tokens/368_front.jpg", "images/tokens/368_back.jpg"] }
         ]
       },
+      {
+        "name": "Redwood National and State Park",
+        "items": [
+          { "name": "Banana Slug", "collected": true, "date": "September 5, 2026", "images": [] },
+          { "name": "Drive-Thru Tree Park", "collected": true, "date": "September 5, 2026", "images": [] },
+          { "name": "California Statehood", "collected": true, "date": "September 5, 2026", "images": ["images/tokens/123_front.jpg", "images/tokens/123_back.jpg"] },
+          { "name": "Highway 101 ", "collected": true, "date": "September 5, 2026", "images": ["images/tokens/542_front.jpg", "images/tokens/542_back.jpg"] }
+        ]
+      },
     ],
     "collector_coins": [
       {
