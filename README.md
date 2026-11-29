@@ -9,15 +9,16 @@ served with GitHub Pages.
 | --- | --- |
 | `index.html` | Home |
 | `portfolio.html` | Work history and projects |
-| `blogs.html`, `blog.html` | Blog index and post viewer; posts live in `blogs/` |
+| `blogs.html`, `blog.html` | Blog pages; posts live in `blogs/` |
 | `souvenirs.html` | Souvenirs |
 
-Content data (work history, portfolio entries) lives in `js/data.js`, and the
-page logic in `js/script.js`. Styles are in `css/style.css`.
+Content data (work history, portfolio entries, the list of blog posts) lives in
+`js/data.js`, and the page logic in `js/script.js`. Styles are in `css/style.css`.
 
 ## Writing a blog post
 
-Copy `blogs/template.html` to `blogs/<YYYY-MM-DD>.html` and fill it in.
+Copy `blogs/template.html` to `blogs/<YYYY-MM-DD>.html`, fill it in, and add an
+entry for it in `js/data.js` with `"link": "blogs/<YYYY-MM-DD>.html"`.
 
 ## Run locally
 
